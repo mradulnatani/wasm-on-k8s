@@ -1,0 +1,43 @@
+# Secrets and Credentials
+*.yaml.dec
+*.dec.yaml
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+*.crt
+
+# Local Development Environments
+.minikube/
+.kube/
+kubeconfig
+kubeconfig.yaml
+.skaffold/
+
+# Package & Dependency Managers
+charts/
+charts/*
+!charts/.gitkeep
+vendor/
+node_modules/
+
+# Helm Artifacts
+*.tgz
+helm-charts/
+
+# Local Kustomize Overrides
+kustomize/overlays/local/
+
+# Tools & IDEs
+.idea/
+.vscode/
+.terraform/
+*.tfstate*
+
+# OS Generated
+.DS_Store
+Thumbs.db
+
